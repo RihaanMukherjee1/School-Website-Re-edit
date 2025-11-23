@@ -1,0 +1,52 @@
+/* MAIN CARD */
+.saintcard {
+  background: #0a1c2e;
+  color: #fff;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.45);
+  transform: scale(0.95);
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+/* POP-UP AND GLOW ON HOVER */
+.saintcard:hover {
+  transform: scale(1.05) translateY(-10px);
+  box-shadow: 0 15px 35px rgba(0, 200, 255, 0.45);
+}
+
+/* FAINT BLUE GLOW BEHIND THE CARD */
+.saintcard::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 16px;
+  background: radial-gradient(rgba(0, 200, 255, 0.25), transparent 70%);
+  opacity: 0;
+  transition: 0.3s ease;
+  z-index: -1;
+}
+
+.saintcard:hover::after {
+  opacity: 1;
+}
+
+/* TITLE TEXT */
+.saintcard-header h1 {
+  color: #8bcaff;
+  text-shadow: 0 0 6px rgba(0, 200, 255, 0.4);
+  margin-bottom: 12px;
+}
+
+/* IMAGE GLOW */
+.saint-img-name img {
+  border-radius: 12px;
+  border: 2px solid #4aa7e8;
+  box-shadow: 0 0 14px rgba(0, 180, 255, 0.3);
+  transition: 0.25s ease;
+}
+
+.saint-img-name img:hover {
+  box-shadow: 0 0 22px rgba(0, 200, 255, 0.7);
+}
